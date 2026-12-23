@@ -1,5 +1,7 @@
 # StoryMotion81 Growth Dashboard
 
+## 👉 [Open the live dashboard](https://gitarb123.github.io/storymotion81-dashboard-/)
+
 A simple static dashboard tracking the growth of **StoryMotion81** — Hindi animated story reels and an animated Mahabharat series across Instagram, Facebook and YouTube.
 
 ## What it shows
